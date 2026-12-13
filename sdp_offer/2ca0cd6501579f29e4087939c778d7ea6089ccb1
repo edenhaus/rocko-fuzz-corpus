@@ -1,0 +1,17 @@
+ì
+a=rtcp-fb:t*cp-fp
+a=rtcp-fbh264:1
+a=rtcp-fb:1
+a=ccp
+a=rt*cp-fbh24=rtcp-fb:1
+a=cc=rtcp-fb:1
+a=acp
+a=rtcp-fbh264z:1
+a=rtcp-fb:YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY1
+a=ccp
+a=rt*cp-fp
+a=rtcp-fbh264:1
+a=rtcp-fb:1
+a=ccp
+a=rt*cp-fbh264:=4:=.<accp
+a=r=rtcp
